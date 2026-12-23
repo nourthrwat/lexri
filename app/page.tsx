@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Link from "next/link";
 import WebflowForm from "@/components/webflow/WebflowForm";
@@ -52,7 +53,7 @@ export default function IndexPage() {
               </div>
             </div>
             <img
-              src="/images/65a0f6d1cf8275464b43b575_Hero-Person.svg"
+              src={asset("/images/65a0f6d1cf8275464b43b575_Hero-Person.svg")}
               loading="lazy"
               style={{
                 transform: "translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)",
@@ -107,7 +108,7 @@ export default function IndexPage() {
                 <div className="services-container">
                   <div className="services-icon-holder">
                     <img
-                      src="/images/65cb7abb5e953c1e0c84c7ac_chat-gpt-2-2-.svg"
+                      src={asset("/images/65cb7abb5e953c1e0c84c7ac_chat-gpt-2-2-.svg")}
                       loading="lazy"
                       alt=""
                       className="services-icon"
@@ -130,13 +131,13 @@ export default function IndexPage() {
                   <div className="services-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -149,7 +150,7 @@ export default function IndexPage() {
                 <div className="services-container">
                   <div className="services-icon-holder">
                     <img
-                      src="/images/65cb79f6fced58be2e75ec5f_section-icon.png"
+                      src={asset("/images/65cb79f6fced58be2e75ec5f_section-icon.png")}
                       loading="lazy"
                       alt=""
                       className="services-icon"
@@ -173,13 +174,13 @@ export default function IndexPage() {
                   <div className="services-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -200,7 +201,7 @@ export default function IndexPage() {
                 <div>Lexri AI Tools</div>
                 <div className="heart-icon-holder">
                   <img
-                    src="/images/67347d48fd0be84e7e6bf19b_lexrilogo-1-1.png"
+                    src={asset("/images/67347d48fd0be84e7e6bf19b_lexrilogo-1-1.png")}
                     loading="lazy"
                     alt=""
                     className="heart-icon"
@@ -209,7 +210,7 @@ export default function IndexPage() {
               </div>
               <div className="job-arrow">
                 <img
-                  src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                  src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                   loading="lazy"
                   alt=""
                   className="service-arrow-image black"
@@ -289,7 +290,7 @@ export default function IndexPage() {
                   <div className="stars-wrapper">
                     <div className="stars-holder">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b527_Stars-Image.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b527_Stars-Image.svg")}
                         loading="lazy"
                         alt=""
                         className="stars-image"
@@ -299,7 +300,7 @@ export default function IndexPage() {
                   </div>
                 </div>
                 <img
-                  src="/images/65a0f6d1cf8275464b43b573_Testimonial.svg"
+                  src={asset("/images/65a0f6d1cf8275464b43b573_Testimonial.svg")}
                   loading="lazy"
                   alt=""
                   className="review-person"
@@ -326,7 +327,7 @@ export default function IndexPage() {
                       <div className="slider-content-wrapper">
                         <div className="slider-logo-holder">
                           <img
-                            src="/images/66bb6a39386c5928685d4ea3_gift-guide.svg"
+                            src={asset("/images/66bb6a39386c5928685d4ea3_gift-guide.svg")}
                             loading="lazy"
                             alt=""
                             className="slider-logo"
@@ -342,10 +343,10 @@ export default function IndexPage() {
                       </div>
                       <div className="slider-image-holder">
                         <img
-                          src="/images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-.webp"
+                          src={asset("/images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-.webp")}
                           loading="lazy"
                           sizes="100vw"
-                          srcSet="/images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-500.webp 500w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-800.webp 800w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-1080.webp 1080w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-1600.webp 1600w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-.webp 1920w"
+                          srcSet={asset("/images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-500.webp 500w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-800.webp 800w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-1080.webp 1080w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-p-1600.webp 1600w, /images/65b79c759e7b44b93d10e314_Green-Gradient-Application-Showcase-Presentation-1-.webp 1920w")}
                           alt=""
                           className="slider-image"
                         />
@@ -357,7 +358,7 @@ export default function IndexPage() {
                       <div className="slider-content-wrapper">
                         <div className="slider-logo-holder">
                           <img
-                            src="/images/66bb6a77586114ddc320d1dc_habit.svg"
+                            src={asset("/images/66bb6a77586114ddc320d1dc_habit.svg")}
                             loading="lazy"
                             alt=""
                             className="slider-logo"
@@ -372,10 +373,10 @@ export default function IndexPage() {
                       </div>
                       <div className="slider-image-holder">
                         <img
-                          src="/images/65b78f2c8a6fcaf3a6cac595_3.webp"
+                          src={asset("/images/65b78f2c8a6fcaf3a6cac595_3.webp")}
                           loading="lazy"
                           sizes="100vw"
-                          srcSet="/images/65b78f2c8a6fcaf3a6cac595_3-p-500.webp 500w, /images/65b78f2c8a6fcaf3a6cac595_3-p-800.webp 800w, /images/65b78f2c8a6fcaf3a6cac595_3-p-1080.webp 1080w, /images/65b78f2c8a6fcaf3a6cac595_3-p-1600.webp 1600w, /images/65b78f2c8a6fcaf3a6cac595_3.webp 1920w"
+                          srcSet={asset("/images/65b78f2c8a6fcaf3a6cac595_3-p-500.webp 500w, /images/65b78f2c8a6fcaf3a6cac595_3-p-800.webp 800w, /images/65b78f2c8a6fcaf3a6cac595_3-p-1080.webp 1080w, /images/65b78f2c8a6fcaf3a6cac595_3-p-1600.webp 1600w, /images/65b78f2c8a6fcaf3a6cac595_3.webp 1920w")}
                           alt=""
                           className="slider-image"
                         />
@@ -387,7 +388,7 @@ export default function IndexPage() {
                       <div className="slider-content-wrapper">
                         <div className="slider-logo-holder">
                           <img
-                            src="/images/66bb6a8bde20ae06a4229c40_product-advice.svg"
+                            src={asset("/images/66bb6a8bde20ae06a4229c40_product-advice.svg")}
                             loading="lazy"
                             alt=""
                             className="slider-logo"
@@ -403,10 +404,10 @@ export default function IndexPage() {
                       </div>
                       <div className="slider-image-holder">
                         <img
-                          src="/images/65b78f4e620362ec525ebeb4_2.webp"
+                          src={asset("/images/65b78f4e620362ec525ebeb4_2.webp")}
                           loading="lazy"
                           sizes="100vw"
-                          srcSet="/images/65b78f4e620362ec525ebeb4_2-p-500.webp 500w, /images/65b78f4e620362ec525ebeb4_2-p-800.webp 800w, /images/65b78f4e620362ec525ebeb4_2-p-1080.webp 1080w, /images/65b78f4e620362ec525ebeb4_2-p-1600.webp 1600w, /images/65b78f4e620362ec525ebeb4_2.webp 1920w"
+                          srcSet={asset("/images/65b78f4e620362ec525ebeb4_2-p-500.webp 500w, /images/65b78f4e620362ec525ebeb4_2-p-800.webp 800w, /images/65b78f4e620362ec525ebeb4_2-p-1080.webp 1080w, /images/65b78f4e620362ec525ebeb4_2-p-1600.webp 1600w, /images/65b78f4e620362ec525ebeb4_2.webp 1920w")}
                           alt=""
                           className="slider-image"
                         />
@@ -417,7 +418,7 @@ export default function IndexPage() {
                 <div className="left-arrow w-slider-arrow-left">
                   <div className="arrow-wrapper">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b528_Black-Arrow-Slider.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b528_Black-Arrow-Slider.svg")}
                       loading="lazy"
                       alt=""
                       className="arrow-image rotated"
@@ -427,7 +428,7 @@ export default function IndexPage() {
                 <div className="right-arrow w-slider-arrow-right">
                   <div className="arrow-wrapper">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b528_Black-Arrow-Slider.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b528_Black-Arrow-Slider.svg")}
                       loading="lazy"
                       alt=""
                       className="arrow-image"
@@ -518,13 +519,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -546,13 +547,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -572,13 +573,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -598,13 +599,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -624,13 +625,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -654,13 +655,13 @@ export default function IndexPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"

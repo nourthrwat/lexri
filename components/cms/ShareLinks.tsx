@@ -1,12 +1,13 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import type { MouseEvent } from "react";
 
 const NETWORKS = [
-  { key: "twitter", icon: "/images/65a0f6d1cf8275464b43b542_TwT.svg", label: "Share on X" },
-  { key: "facebook", icon: "/images/65a0f6d1cf8275464b43b541_FB.svg", label: "Share on Facebook" },
-  { key: "linkedin", icon: "/images/65a0f6d1cf8275464b43b540_Linked.svg", label: "Share on LinkedIn" },
-  { key: "instagram", icon: "/images/65a0f6d1cf8275464b43b543_Insta.svg", label: "Share on Instagram" },
+  { key: "twitter", icon: asset("/images/65a0f6d1cf8275464b43b542_TwT.svg"), label: "Share on X" },
+  { key: "facebook", icon: asset("/images/65a0f6d1cf8275464b43b541_FB.svg"), label: "Share on Facebook" },
+  { key: "linkedin", icon: asset("/images/65a0f6d1cf8275464b43b540_Linked.svg"), label: "Share on LinkedIn" },
+  { key: "instagram", icon: asset("/images/65a0f6d1cf8275464b43b543_Insta.svg"), label: "Share on Instagram" },
 ] as const;
 
 function shareUrl(network: (typeof NETWORKS)[number]["key"], url: string, title: string) {

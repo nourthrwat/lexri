@@ -1,3 +1,4 @@
+import { BASE, asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -42,12 +43,12 @@ export default function HowToDeleteYourAccountPage() {
               Questions
             </a>
           </div>
-          <a href="/" target="_blank" className="menu-button-2 w-inline-block">
+          <a href={`${BASE}/`} target="_blank" className="menu-button-2 w-inline-block">
             <div className="menu-button-content-wrapper">
-              <img src="/images/6662a7333a58cd17caa6b1d4_Globe.svg" loading="lazy" alt="" className="icon-size-27" />
+              <img src={asset("/images/6662a7333a58cd17caa6b1d4_Globe.svg")} loading="lazy" alt="" className="icon-size-27" />
               <div className="medium-s grey-40">Visit Website</div>
             </div>
-            <img src="/images/6662a7333a58cd17caa6b1ee_Arrow-Up.svg" loading="lazy" alt="" className="icon-size-27" />
+            <img src={asset("/images/6662a7333a58cd17caa6b1ee_Arrow-Up.svg")} loading="lazy" alt="" className="icon-size-27" />
           </a>
         </nav>
         <div className="page-layout-content">
@@ -210,7 +211,7 @@ export default function HowToDeleteYourAccountPage() {
                           <div className="medium-m">Support</div>
                         </div>
                         <img
-                          src="/images/6662a7353a58cd17caa6b43b_Arrow-Right.svg"
+                          src={asset("/images/6662a7353a58cd17caa6b43b_Arrow-Right.svg")}
                           loading="lazy"
                           alt=""
                           className="icon-size-20"

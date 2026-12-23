@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import VideoAskEmbed from "@/components/VideoAskEmbed";
 
@@ -26,7 +27,7 @@ export default function InfluencerPartnershipsPage() {
           <h1 className="bold-collab">Earn While Giving Value</h1>
           <div className="split space-top-medium">
             <img
-              src="/images/664f49b1c8833a070f263dc3_hero_image_short.svg"
+              src={asset("/images/664f49b1c8833a070f263dc3_hero_image_short.svg")}
               loading="lazy"
               id="w-node-_37c32f37-fb88-b01d-efb9-3ff7bda77cac-9d10f707"
               alt=""
@@ -40,7 +41,7 @@ export default function InfluencerPartnershipsPage() {
                     className="feature-with-icon limit-tiny"
                   >
                     <img
-                      src="/images/664f42f8edcfe61497e2b935_white-icon-3.svg"
+                      src={asset("/images/664f42f8edcfe61497e2b935_white-icon-3.svg")}
                       loading="lazy"
                       alt=""
                       className="icon"
@@ -55,7 +56,7 @@ export default function InfluencerPartnershipsPage() {
                     className="feature-with-icon limit-tiny"
                   >
                     <img
-                      src="/images/664f42f7edcfe61497e2b923_white-icon-1.svg"
+                      src={asset("/images/664f42f7edcfe61497e2b923_white-icon-1.svg")}
                       loading="lazy"
                       alt=""
                       className="icon"
@@ -157,13 +158,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -187,13 +188,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -216,13 +217,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -245,13 +246,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -275,13 +276,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -302,13 +303,13 @@ export default function InfluencerPartnershipsPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
 import "./webflow.css";
@@ -11,6 +12,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lexri.com"),
   title: "Lexri",
   description: "Lexri",
+  // Set while this is a copy of the live lexri.com, so Google does not index both
+  robots: process.env.NEXT_PUBLIC_NOINDEX === "1" ? { index: false, follow: false } : undefined,
   openGraph: { type: "website" },
   twitter: { card: "summary_large_image" },
 };
@@ -31,7 +34,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: headScript }} />
         <link
           rel="preload"
-          href="/fonts/65a0f6d1cf8275464b43b51a_ClashGrotesk-Variable.ttf"
+          href={asset("/fonts/65a0f6d1cf8275464b43b51a_ClashGrotesk-Variable.ttf")}
           as="font"
           type="font/ttf"
           crossOrigin="anonymous"

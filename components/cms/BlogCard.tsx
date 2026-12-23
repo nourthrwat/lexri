@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import type { Post } from "@/lib/cms";
 
@@ -8,11 +9,11 @@ export default function BlogCard({ post, hoverId }: { post: Post; hoverId?: stri
       <Link href={`/post/${post.slug}`} className="blog-link-holder w-inline-block">
         <div data-w-id={hoverId} className="blog-thumbnail-holder">
           <img
-            src={post.thumbnail.src}
+            src={asset(post.thumbnail.src)}
             loading="lazy"
             alt=""
             sizes={post.thumbnail.sizes}
-            srcSet={post.thumbnail.srcSet}
+            srcSet={asset(post.thumbnail.srcSet)}
             className="blog-thumbnail"
           />
         </div>

@@ -7,7 +7,7 @@ A Next.js rebuild of [lexri.com](https://www.lexri.com), made from the published
 ```bash
 npm install
 npm run dev      # http://localhost:3000
-npm run build && npm start   # production build
+npm run build    # static site in /out
 ```
 
 Requires Node 20.9 or newer.
@@ -42,7 +42,11 @@ The Webflow Interactions (fade-ins on scroll, page-load animations, the menu ope
 
 ### Forms
 
-The newsletter and Request Tool forms post to `app/api/forms/route.ts` and show Webflow's original success and error messages. Set `FORM_WEBHOOK_URL` (for example a Zapier, Make or Slack webhook) to forward submissions; without it they are only written to the server log. See `.env.example`.
+GitHub Pages has no server, so the newsletter and Request Tool forms post straight from the browser to a form service. Add its address (Formspree, Make, Zapier...) as a repository variable named `FORM_ENDPOINT` (Settings > Secrets and variables > Actions > Variables) and run the deploy again. Until then the forms show their error message.
+
+## Deploy
+
+Every push to `main` builds the site and publishes it to GitHub Pages (`.github/workflows/deploy.yml`). Settings > Pages > Source must be "GitHub Actions". The site is set to noindex while lexri.com is still on Webflow; remove `NEXT_PUBLIC_NOINDEX` from the workflow at launch.
 
 ## Notes
 

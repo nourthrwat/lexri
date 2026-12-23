@@ -1,15 +1,16 @@
 "use client";
 
+import { asset } from "@/lib/asset";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const LOGO = "/images/67347c85683eebf779a3470c_lexrilogo-1-.png";
+const LOGO = asset("/images/67347c85683eebf779a3470c_lexrilogo-1-.png");
 const LOGO_SRCSET =
-  "/images/67347c85683eebf779a3470c_lexrilogo-1-p-500.png 500w, /images/67347c85683eebf779a3470c_lexrilogo-1-.png 772w";
+  asset("/images/67347c85683eebf779a3470c_lexrilogo-1-p-500.png 500w, /images/67347c85683eebf779a3470c_lexrilogo-1-.png 772w");
 const LOGO_SIZES = "(max-width: 479px) 98vw, (max-width: 767px) 99vw, (max-width: 772px) 100vw, 772px";
-const FLAG = "/images/66699cc4d9bc0d9a5ddf3a1b_flagpack-gb-ukm.svg";
-const MENU_LOTTIE = "/lottie/65a0f6d1cf8275464b43b56e_Menu-Icon-White.json";
+const FLAG = asset("/images/66699cc4d9bc0d9a5ddf3a1b_flagpack-gb-ukm.svg");
+const MENU_LOTTIE = asset("/lottie/65a0f6d1cf8275464b43b56e_Menu-Icon-White.json");
 const APP_LINK = "https://lexri.applywise.com/lexri-website";
 
 const LINKS = [
@@ -194,7 +195,7 @@ export default function Navbar() {
                   <div className="menu-info-wrapper hide">
                     <div className="menu-info">
                       <img
-                        src="/images/65cb7753b6e3af161c002aff_lexri-logo-white.svg"
+                        src={asset("/images/65cb7753b6e3af161c002aff_lexri-logo-white.svg")}
                         loading="lazy"
                         width="Auto"
                         height="Auto"

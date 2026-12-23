@@ -1,3 +1,4 @@
+import { BASE, asset } from "@/lib/asset";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -29,12 +30,12 @@ export default function SupportPage() {
               Lexri AI Support
             </a>
           </div>
-          <a href="/" target="_blank" className="menu-button-2 w-inline-block">
+          <a href={`${BASE}/`} target="_blank" className="menu-button-2 w-inline-block">
             <div className="menu-button-content-wrapper">
-              <img src="/images/6662a7333a58cd17caa6b1d4_Globe.svg" loading="lazy" alt="" className="icon-size-27" />
+              <img src={asset("/images/6662a7333a58cd17caa6b1d4_Globe.svg")} loading="lazy" alt="" className="icon-size-27" />
               <div className="medium-s grey-40">Visit Website</div>
             </div>
-            <img src="/images/6662a7333a58cd17caa6b1ee_Arrow-Up.svg" loading="lazy" alt="" className="icon-size-27" />
+            <img src={asset("/images/6662a7333a58cd17caa6b1ee_Arrow-Up.svg")} loading="lazy" alt="" className="icon-size-27" />
           </a>
         </nav>
         <div className="page-layout-content">

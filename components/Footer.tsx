@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import CurrentLink from "@/components/webflow/CurrentLink";
 
 /** Site footer (same on every page). */
@@ -43,7 +44,7 @@ export default function Footer() {
                 <div className="footer-logo-holder">
                   <CurrentLink href="/" className="footer-logo-wrapper w-inline-block">
                     <img
-                      src="/images/67347d48fd0be84e7e6bf19b_lexrilogo-1-1.png"
+                      src={asset("/images/67347d48fd0be84e7e6bf19b_lexrilogo-1-1.png")}
                       loading="lazy"
                       alt=""
                       className="footer-logo"
@@ -52,7 +53,7 @@ export default function Footer() {
                   <CurrentLink href="/blog" className="contact-us-button w-inline-block">
                     <div>View AI Tools</div>
                     <img
-                      src="/images/65a0f6d1cf8275464b43b56d_Red-Arrow-Up.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b56d_Red-Arrow-Up.svg")}
                       loading="lazy"
                       alt=""
                       className="contact-arrow hide"

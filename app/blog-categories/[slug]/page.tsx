@@ -8,6 +8,8 @@ export function generateStaticParams() {
   return Object.keys(categories).map((slug) => ({ slug }));
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({ params }: PageProps<"/blog-categories/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const c = getCategory(slug);

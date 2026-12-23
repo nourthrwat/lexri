@@ -3,11 +3,14 @@
 import { useRef, type FormEvent, type HTMLAttributes } from "react";
 import { usePathname } from "next/navigation";
 
+const ENDPOINT = process.env.NEXT_PUBLIC_FORM_ENDPOINT;
+
 type Props = HTMLAttributes<HTMLDivElement> & { [key: `data-${string}`]: string | undefined };
 
 /**
  * Webflow form block (.w-form). Keeps Webflow's markup and messages:
- * the form posts to /api/forms, then hides itself and shows .w-form-done,
+ * the form posts to NEXT_PUBLIC_FORM_ENDPOINT
+ * (Formspree, Make, Zapier...), then hides itself and shows .w-form-done,
  * or shows .w-form-fail on error.
  */
 export default function WebflowForm({ children, ...rest }: Props) {
@@ -26,21 +29,13 @@ export default function WebflowForm({ children, ...rest }: Props) {
     if (fail) fail.style.display = "none";
     if (submit?.dataset.wait) submit.value = submit.dataset.wait;
 
-    const fields: Record<string, string> = {};
-    new FormData(form).forEach((v, k) => {
-      fields[k] = String(v);
-    });
+    const data = new FormData(form);
+    data.append("_form", form.dataset.name || form.getAttribute("name") || "Form");
+    data.append("_page", pathname);
     try {
-      const res = await fetch("/api/forms", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          name: form.dataset.name || form.getAttribute("name"),
-          page: pathname,
-          elementId: form.dataset.wfElementId,
-          fields,
-        }),
-      });
+      // No endpoint configured: show the error message instead of losing the submission silently
+      if (!ENDPOINT) throw new Error("NEXT_PUBLIC_FORM_ENDPOINT is not set");
+      const res = await fetch(ENDPOINT, { method: "POST", headers: { Accept: "application/json" }, body: data });
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
       form.style.display = "none";

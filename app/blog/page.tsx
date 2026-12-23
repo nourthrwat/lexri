@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Link from "next/link";
 import BlogCard from "@/components/cms/BlogCard";
@@ -47,11 +48,11 @@ export default function BlogPage() {
                         </div>
                         <div className="featured-blog-thumbnail-image-holder">
                           <img
-                            src={f.image.src}
+                            src={asset(f.image.src)}
                             loading="lazy"
                             alt=""
                             sizes={f.image.sizes}
-                            srcSet={f.image.srcSet}
+                            srcSet={asset(f.image.srcSet)}
                             className="featured-blog-thumbnail-image"
                           />
                         </div>

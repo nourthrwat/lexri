@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { asset } from "@/lib/asset";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogCard from "@/components/cms/BlogCard";
@@ -9,6 +10,8 @@ import { getPost, posts } from "@/lib/cms";
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
 }
+
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: PageProps<"/post/[slug]">): Promise<Metadata> {
   const { slug } = await params;
@@ -44,9 +47,9 @@ export default async function PostPage({ params }: PageProps<"/post/[slug]">) {
             <img
               loading="lazy"
               alt=""
-              src={post.mainImage.src}
+              src={asset(post.mainImage.src)}
               sizes={post.mainImage.sizes}
-              srcSet={post.mainImage.srcSet}
+              srcSet={asset(post.mainImage.srcSet)}
               className="blog-post-main-image"
             />
           </div>

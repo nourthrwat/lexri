@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import WebflowForm from "@/components/webflow/WebflowForm";
 
@@ -153,7 +154,7 @@ export default function ContactPage() {
             </WebflowForm>
           </div>
           <img
-            src="/images/65a0f6d1cf8275464b43b570_Contact-Person.svg"
+            src={asset("/images/65a0f6d1cf8275464b43b570_Contact-Person.svg")}
             loading="lazy"
             alt=""
             className="contact-person"
@@ -184,13 +185,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -210,13 +211,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -237,13 +238,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -267,13 +268,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -294,13 +295,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"
@@ -324,13 +325,13 @@ export default function ContactPage() {
                   <div className="faq-arrow-holder">
                     <div className="services-arrow-wrapper">
                       <img
-                        src="/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b523_Black-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image black"
                       />
                       <img
-                        src="/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg"
+                        src={asset("/images/65a0f6d1cf8275464b43b522_Gold-Arrow.svg")}
                         loading="lazy"
                         alt=""
                         className="service-arrow-image gold"

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -49,7 +50,7 @@ export default function OurAppPage() {
               </div>
               <div className="about-illustation-image-holder">
                 <img
-                  src="/images/66bcc9365b9cc829ad8984d4_Cream-Simple-Get-App-Instagram-Story.svg"
+                  src={asset("/images/66bcc9365b9cc829ad8984d4_Cream-Simple-Get-App-Instagram-Story.svg")}
                   loading="lazy"
                   width="Auto"
                   height="Auto"
@@ -151,13 +152,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -174,13 +175,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -198,13 +199,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -221,13 +222,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -244,13 +245,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -267,13 +268,13 @@ export default function OurAppPage() {
                 <div className="arrow-holder">
                   <div className="job-arrow">
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image black"
                     />
                     <img
-                      src="/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg"
+                      src={asset("/images/65a0f6d1cf8275464b43b525_Arrow-White-Right.svg")}
                       loading="lazy"
                       alt=""
                       className="service-arrow-image gold"
@@ -313,7 +314,7 @@ export default function OurAppPage() {
               </div>
               <div className="about-illustation-image-holder">
                 <img
-                  src="/images/669d7471fd6d8875cd86aa91_image-17-.png"
+                  src={asset("/images/669d7471fd6d8875cd86aa91_image-17-.png")}
                   loading="lazy"
                   style={{
                     transform: "translate3d(0, 30px, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)",
@@ -321,7 +322,7 @@ export default function OurAppPage() {
                   }}
                   sizes="(max-width: 479px) 94vw, (max-width: 767px) 67vw, (max-width: 991px) 38vw, (max-width: 1439px) 31vw, (max-width: 1919px) 400px, 404.6875px"
                   alt=""
-                  srcSet="/images/669d7471fd6d8875cd86aa91_image-17-p-500.png 500w, /images/669d7471fd6d8875cd86aa91_image-17-.png 658w"
+                  srcSet={asset("/images/669d7471fd6d8875cd86aa91_image-17-p-500.png 500w, /images/669d7471fd6d8875cd86aa91_image-17-.png 658w")}
                   className="about-illustation-image"
                 />
               </div>
