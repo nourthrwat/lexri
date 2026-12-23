@@ -1,0 +1,9 @@
+/* Site-wide custom code from the Webflow project settings */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,6 @@
+.next
+node_modules
+public
+content
+lib/ix/data.json
+app/webflow.css
